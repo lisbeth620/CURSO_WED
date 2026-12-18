@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mundo y Continentes Tours</title>
+    <link rel="stylesheet" href="../ES_CSS/css/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Mundo y Continentes Tours</div>
+     <nav class="menu">
+    <ul>
+        <li><a href="index.html" class="activo">🏠 Inicio</a></li>
+        <li><a href="nosotros.html">👥 Nosotros</a></li>
+        <li><a href="destinos.html">🌍 Destinos</a></li>
+        <li><a href="paquetes.html">🧳 Paquetes</a></li>
+        <li><a href="contacto.html">✉️ Contacto</a></li>
+    </ul>
+
+        </nav>
+    </header>
+  
+    <main>
+        <section>
+            <h2>Contáctanos</h2>
+            <p>Envíanos tu consulta y nuestro equipo te ayudará a planificar tu próximo viaje.</p>
+        </section>
+
+        <section class="grid-2">
+            <div class="formulario-contenedor">
+                <h3>Formulario de consultas</h3>
+                <form action="#" method="post">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Torres" required minlength="3">
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono / WhatsApp (9 dígitos):</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="999888777" pattern="[0-9]{9}" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="paquete">Paquete de interés:</label>
+                        <select id="paquete" name="paquete" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="europa">America</option>
+                            <option value="europa">Europa</option>
+                            <option value="asia">Asia</option>
+                            <option value="africa">África</option>
+                            <option value="oceania">Oceanía</option>
+                            <option value="antartida">Antártida</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="fecha">Fecha tentativa de viaje:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="personas">Número de viajeros:</label>
+                        <input type="number" id="personas" name="personas" min="1" max="30" value="1" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Detalles de tu consulta:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Indica tus preferencias, dudas o requerimientos especiales..." required minlength="10"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar consulta</button>
+                </form>
+            </div>
+
+            <article class="card">
+                <div class="card-contenido">
+                    <h3>Información de atención</h3>
+                    <p><strong>Agencia:</strong> Mundo y Continentes Tours</p>
+                    <p><strong>Dirección:</strong> Jr. Lima 450, Plaza de Armas</p>
+                    <p><strong>Teléfono / WhatsApp:</strong> +51 951 000 000</p>
+                    <p><strong>Correo electrónico:</strong> reservas@mundoycontinentes.com</p>
+                    <p><strong>Horario de atención:</strong> Lunes a sábado, de 8:30 AM a 7:00 PM</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mundo y Continentes Tours - Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
